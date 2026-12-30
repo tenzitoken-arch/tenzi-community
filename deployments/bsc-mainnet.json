@@ -1,0 +1,48 @@
+{
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "sourceCommit": "d791472",
+  "deployedAt": "2026-12-25",
+  "owner": {
+    "type": "Safe Multisig 1.5.0+L2, 2-of-3",
+    "address": "0x464f9CAe15583144910104D45Eb26653409a3BBa"
+  },
+  "contracts": {
+    "matrixProxy": {
+      "name": "TENZI Community Matrix (ERC1967Proxy)",
+      "address": "0x8eF7003bd9EaB5Eee85c85A2F331Fe16Ee724F95",
+      "tx": "0x3b9a3df1b6e8d45e70b82d2b0aace03cf19ce51f5963091dc876f8f7bd88e1ae",
+      "block": 141336412
+    },
+    "matrixImplementation": {
+      "name": "TENZI_MatrixCommunity",
+      "source": "contracts/matrix/TENZI_MatrixCommunity.sol",
+      "address": "0x45F9A54C26e88705793bff6ee0903Ad2830477dB",
+      "tx": "0xa2574a094373ce66017a1af1bc0279ee3cc074f157bbd89480071eb2b05501a5"
+    },
+    "continuityLibrary": {
+      "name": "MatrixContinuity",
+      "source": "contracts/matrix/MatrixContinuity.sol",
+      "address": "0x5b1B29eD38982E7bcaa5Ffb45465D8047bA4AFC3",
+      "tx": "0x4b06c1dee31733700e641c036f90adbe17f48d0def8ddd4ae67896266e624e80"
+    },
+    "lens": {
+      "name": "TENZI_MatrixLens",
+      "source": "contracts/TENZI_MatrixLens.sol",
+      "address": "0x08BD5A6afAa69a4b835f0A26939092EE16bf7a19",
+      "tx": "0xcbb6aee8a777534bb8d069fbea6e5209a4d3a88bc06adf9eb1818ad73617f545"
+    },
+    "registryProxy": {
+      "name": "TENZI Genesis Registry (ERC1967Proxy)",
+      "address": "0xf9cFe8f772a2d25107FAf66340b97F5aE076B43f",
+      "tx": "0xcb0bc7e965f5e580c528257730c44cfc2c1d67d680a30c66a08f673aa1b9e042",
+      "block": 141336424
+    },
+    "registryImplementation": {
+      "name": "TENZI_GenesisRegistry",
+      "source": "contracts/genesis/TENZI_GenesisRegistry.sol",
+      "address": "0x2BC99abC40B0c90481e22632cD69247DFF7fa7b4",
+      "tx": "0x1c473b9430bf83fc7c3a8265f05050d5d0ab8048ea0759b539789cd5e6d84f4f"
+    }
+  }
+}

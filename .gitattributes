@@ -1,0 +1,2 @@
+# Keep the Solidity sources byte-exact: the deployed metadata hash depends on their bytes (CRLF).
+*.sol -text

@@ -1,0 +1,23 @@
+{
+  "name": "tenzi-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Source code of the TENZI Community smart contracts deployed on BNB Smart Chain Mainnet (Chain ID 56).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "verify:bytecode": "node scripts/verify-bytecode.js"
+  },
+  "devDependencies": {
+    "@openzeppelin/upgrades-core": "1.44.1",
+    "ethers": "6.15.0",
+    "hardhat": "2.26.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0"
+  }
+}
